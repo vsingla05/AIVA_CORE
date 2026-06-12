@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "@google/genai": "^1.15.0",
+    "@google/generative-ai": "^0.24.1",
+    "@xenova/transformers": "^2.17.2",
+    "agenda": "^5.0.0",
+    "axios": "^1.11.0",
+    "bcrypt": "^6.0.0",
+    "chrono-node": "^2.8.4",
+    "cloudinary": "^1.37.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "markdown-it": "^14.1.0",
+    "mongoose": "^8.18.0",
+    "multer": "^1.4.5-lts.1",
+    "multer-storage-cloudinary": "^4.0.0",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.5",
+    "nodemon": "^3.1.10",
+    "openai": "^5.15.0",
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.17.2",
+    "puppeteer": "^24.29.1",
+    "socket.io": "^4.8.1",
+    "streamifier": "^0.1.1",
+    "string-similarity": "^4.0.4"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "monitoring": "node monitoring-service.js",
+    "monitoring:dev": "nodemon monitoring-service.js",
+    "monitoring:test": "RUN_ON_STARTUP=true MONITORING_CRON='*/5 * * * *' node monitoring-service.js"
+  }
+}
